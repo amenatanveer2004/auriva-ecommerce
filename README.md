@@ -189,45 +189,6 @@ mvn clean spring-boot:run
 
 Open: `http://localhost:8080`
 
-## Seed Data
-
-- `data.sql` contains sample product data.
-- In Docker Compose, this file is mounted into PostgreSQL init scripts.
-
-## Screenshots and GIFs
-
-Add screenshots/GIFs to `docs/screenshots/` and keep these names (or update paths below):
-- `docs/screenshots/user-register.png`
-- `docs/screenshots/user-login.png`
-- `docs/screenshots/user-home.png`
-- `docs/screenshots/user-cart.png`
-- `docs/screenshots/user-checkout.png`
-- `docs/screenshots/user-orders.png`
-- `docs/screenshots/admin-products.png`
-- `docs/screenshots/admin-orders.png`
-- `docs/screenshots/admin-users.png`
-- `docs/screenshots/admin-user-edit.png`
-- `docs/screenshots/user-flow.gif`
-- `docs/screenshots/admin-flow.gif`
-
-### User Module
-
-![User Home](docs/screenshots/user-register.png)
-![User Home](docs/screenshots/user-login.png)
-![User Home](docs/screenshots/user-home.png)
-![User Cart](docs/screenshots/user-cart.png)
-![User Checkout](docs/screenshots/user-checkout.png)
-![User Orders](docs/screenshots/user-orders.png)
-![User Orders](docs/screenshots/product-out-of-stock.png)
-
-
-
-### Admin Module
-
-![Admin Products](docs/screenshots/admin-products.png)
-![Admin Orders](docs/screenshots/admin-orders.png)
-![Admin Users](docs/screenshots/admin-users.png)
-![Admin Edit User](docs/screenshots/admin-user-edit.png)
 
 
 ## Security Notes
